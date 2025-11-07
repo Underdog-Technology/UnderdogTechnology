@@ -1,0 +1,836 @@
+
+<!doctype html>
+<html class="h-100" lang="en">
+
+  <head>
+      <!-- Google tag (gtag.js) -->
+      <script async src="https://www.googletagmanager.com/gtag/js?id=G-CL8T5LJG7T"></script>
+      <script>
+        window.dataLayer = window.dataLayer || [];
+        function gtag(){dataLayer.push(arguments);}
+        gtag('js', new Date());
+
+        gtag('config', 'G-CL8T5LJG7T');
+      </script>
+
+      <meta charset="utf-8">
+      <meta name="viewport" content="width=device-width,initial-scale=1,shrink-to-fit=no">
+      <meta name="description" content="A well made and handcrafted Bootstrap 5 template">
+      <link rel="apple-touch-icon" sizes="180x180" href="img/apple-touch-icon.png">
+      <link rel="icon" type="image/png" sizes="32x32" href="img/favicon-32x32.png">
+      <link rel="icon" type="image/png" sizes="16x16" href="img/favicon-16x16.png">
+      <link rel="icon" type="image/png" sizes="96x96" href="img/favicon.png">
+      <meta name="author" content="Andrés Montenegro">
+      <meta name="HandheldFriendly" content="true">
+      <title>Underdog Technology</title>
+      <link rel="stylesheet" href="css/theme.min.css">
+      <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+
+      <meta name="description" content="Underdog Technology. Web Scraping Experts.">
+
+      <meta property="og:title" content="Underdog Technology">
+      <meta property="og:description" content="Underdog Technology. Web Scraping Experts.">
+      <meta property="og:image" content="img/preview.png">
+      <meta property="og:url" content="https://www.underdogtech.com">
+      <meta property="og:type" content="website">
+
+      <meta name="twitter:card" content="summary_large_image">
+      <meta name="twitter:title" content="Underdog Technology">
+      <meta name="twitter:description" content="Underdog Technology. Web Scraping Experts.">
+      <meta name="twitter:image" content="img/preview.png">
+
+      <link rel="canonical" href="https://www.underdogtech.com">
+      <meta name="robots" content="index, follow">
+   <style>
+
+/* inter-300 - latin */
+@font-face {
+  font-family: 'Inter';
+  font-style: normal;
+  font-weight: 300;
+  font-display: swap;
+  src: local(''),
+       url('fonts/inter-v12-latin-300.woff2') format('woff2'), /* Chrome 26+, Opera 23+, Firefox 39+ */
+       url('fonts/inter-v12-latin-300.woff') format('woff'); /* Chrome 6+, Firefox 3.6+, IE 9+, Safari 5.1+ */
+}
+
+/* inter-400 - latin */
+@font-face {
+  font-family: 'Inter';
+  font-style: normal;
+  font-weight: 400;
+  font-display: swap;
+  src: local(''),
+       url('fonts/inter-v12-latin-regular.woff2') format('woff2'), /* Chrome 26+, Opera 23+, Firefox 39+ */
+       url('fonts/inter-v12-latin-regular.woff') format('woff'); /* Chrome 6+, Firefox 3.6+, IE 9+, Safari 5.1+ */
+}
+
+@font-face {
+  font-family: 'Inter';
+  font-style: normal;
+  font-weight: 500;
+  font-display: swap;
+  src: local(''),
+       url('fonts/inter-v12-latin-500.woff2') format('woff2'), /* Chrome 26+, Opera 23+, Firefox 39+ */
+       url('fonts/inter-v12-latin-500.woff') format('woff'); /* Chrome 6+, Firefox 3.6+, IE 9+, Safari 5.1+ */
+}
+@font-face {
+  font-family: 'Inter';
+  font-style: normal;
+  font-weight: 700;
+  font-display: swap;
+  src: local(''),
+       url('fonts/inter-v12-latin-700.woff2') format('woff2'), /* Chrome 26+, Opera 23+, Firefox 39+ */
+       url('fonts/inter-v12-latin-700.woff') format('woff'); /* Chrome 6+, Firefox 3.6+, IE 9+, Safari 5.1+ */
+}
+
+/* Social Links */
+
+.footer-social {
+  display: flex;
+  justify-content: center;
+  gap: 18px;
+  margin-top: 25px;
+  margin-bottom: 10px;
+}
+
+.footer-social a {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 42px;
+  height: 42px;
+  border-radius: 50%;
+  background: rgba(255, 255, 255, 0.08);
+  color: #ffffff;
+  font-size: 20px;
+  transition: all 0.3s ease;
+  text-decoration: none;
+}
+
+.footer-social a:hover {
+  background: #ffb000; /* accent color */
+  color: #fff;
+  transform: translateY(-2px);
+}
+
+.footer-copy {
+  text-align: center;
+  color: rgba(255, 255, 255, 0.5);
+  font-size: 0.9rem;
+  margin-top: 10px;
+}
+
+</style>
+
+
+  </head>
+
+  <body class="bg-black text-white mt-0" data-bs-spy="scroll" data-bs-target="#navScroll">
+
+<nav id="navScroll" class="navbar navbar-dark bg-black fixed-top px-vw-5" tabindex="0">
+  <div class="container">
+    <a class="navbar-brand pe-md-4 fs-4 col-12 col-md-auto text-center" href="#home">
+      <span class="ms-md-1 mt-1 fw-bolder me-md-5">
+        <img src="img/logo.png" width="60px" height="60px" class="img-fluid">
+      </span>
+    </a>
+
+    <ul class="navbar-nav mx-auto mb-2 mb-lg-0 list-group list-group-horizontal">
+      <li class="nav-item">
+        <a class="nav-link fs-5" href="#home" aria-label="Homepage">
+          Home
+        </a>
+      </li>
+      <li class="nav-item">
+        <a class="nav-link fs-5" href="#about" aria-label="About">
+          About
+        </a>
+      </li>
+      <li class="nav-item">
+        <a class="nav-link fs-5" href="#services" aria-label="Services">
+          Services
+        </a>
+      </li>
+      <li class="nav-item">
+        <a class="nav-link fs-5" href="#industries" aria-label="Industries">
+          Industries
+        </a>
+      </li>
+      <li class="nav-item">
+        <a class="nav-link fs-5" href="#portfolio" aria-label="Portfolio">
+          Portfolio
+        </a>
+      </li>
+      <li class="nav-item">
+        <a class="nav-link fs-5" href="#process" aria-label="Process">
+          Process
+        </a>
+      </li>
+      <li class="nav-item">
+        <a class="nav-link fs-5" href="#pricing" aria-label="Pricing">
+          Pricing
+        </a>
+      </li>
+      <li class="nav-item">
+        <a class="nav-link fs-5" href="#stats" aria-label="Stats">
+          Stats
+        </a>
+      </li>
+      <li class="nav-item">
+        <a class="nav-link fs-5" href="#reviews" aria-label="Reviews">
+          Reviews
+        </a>
+      </li>
+
+    </ul>
+      <a href="https://calendly.com/underdogtechnology-com/30min" target="_blank" aria-label="Schedule A Call" class="btn btn-outline-light">
+        <small>Request A Quote</small>
+      </a>
+</div>
+</nav>
+
+    <main>
+      <div id="home" class="w-100 overflow-hidden position-relative bg-black text-white" data-aos="fade">
+        <div class="position-absolute w-100 h-100 bg-black opacity-75 top-0 start-0"></div>
+        <div class="container py-vh-4 position-relative mt-5 px-vw-5 text-center">
+        <div class="row d-flex align-items-center justify-content-center py-vh-5">
+          <div class="col-12 col-xl-10">
+            <img src="img/logo.png" width="300px" height="300px" class="img-fluid">
+            </br></br></br>
+            <!--<span class="h5 text-secondary fw-lighter">Our Mission</span>-->
+            <h1 class="display-huge mt-3 mb-3 lh-1">Web Scraping Experts</h1>
+          </div>
+          <div class="col-12 col-xl-8">
+            <p class="lead text-secondary">Built for the Underdogs of Data</p>
+          </div>
+          <div class="col-12 text-center">
+            <a href="https://calendly.com/underdogtechnology-com/30min" target="_blank" class="btn btn-xl btn-light">Request A Quote
+              <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="currentColor" class="bi bi-arrow-right" viewBox="0 0 16 16">
+        <path fill-rule="evenodd" d="M1 8a.5.5 0 0 1 .5-.5h11.793l-3.147-3.146a.5.5 0 0 1 .708-.708l4 4a.5.5 0 0 1 0 .708l-4 4a.5.5 0 0 1-.708-.708L13.293 8.5H1.5A.5.5 0 0 1 1 8z"/>
+      </svg>
+      </a>
+          </div>
+        </div>
+      </div>
+      </div>
+
+<div class="w-100 position-relative bg-black text-white bg-cover d-flex align-items-center">
+  <div class="container-fluid px-vw-5">
+    <div class="position-absolute w-100 h-50 bg-dark bottom-0 start-0"></div>
+    <div class="row d-flex align-items-center position-relative justify-content-center px-0 g-5">
+      <div class="col-12 col-lg-6">
+        <img src="img/am/home1.jpeg" width="2280" height="1732" alt="abstract image" class="img-fluid position-relative rounded-5 shadow" data-aos="fade-up">
+      </div>
+      <div class="col-12 col-md-6 col-lg-3">
+        <img src="img/am/home2.jpg" width="1116" height="1578" alt="abstract image" class="img-fluid position-relative rounded-5 shadow" data-aos="fade-up" data-aos-duration="2000">
+      </div>
+      <div class="col-12 col-md-6 col-lg-3">
+        <img src="img/am/home3.jpeg" width="1116" height="848" alt="abstract image" class="img-fluid position-relative rounded-5 shadow" data-aos="fade-up" data-aos-duration="3000">
+      </div>
+    </div>
+  </div>
+</div>
+<div id="about" class="bg-dark">
+  <div class="container px-vw-5 py-vh-5">
+    <div class="row d-flex align-items-center">
+      <div class="col-12 col-lg-7 text-lg-end" data-aos="fade-right">
+        <span class="h5 text-secondary fw-lighter">About Us</span>
+        <h2 class="display-4">We build reliable, maintainable data extraction systems for E-Commerce, Analytics, Real Estate, Automation, Research and more, tailored to your business.</h2>
+      </div>
+      <div class="col-12 col-lg-5" data-aos="fade-left">
+        <h3 class="pt-5">Why Underdog Technology?</h3>
+        <p class="text-secondary">Underdog Technology was born from years of hands-on scraping work. We’ve built dozens of private scrapers, APIs and automations for real businesses. We understand the headaches of maintenance and scaling, so we build with that in mind.<br>
+          <a href="https://calendly.com/underdogtechnology-com/30min" target="_blank" class="link-fancy link-fancy-light me-2">Request A Quote</a>
+          <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" fill="currentColor" class="bi bi-arrow-right-circle" viewBox="0 0 16 16">
+  <path fill-rule="evenodd" d="M1 8a7 7 0 1 0 14 0A7 7 0 0 0 1 8zm15 0A8 8 0 1 1 0 8a8 8 0 0 1 16 0zM4.5 7.5a.5.5 0 0 0 0 1h5.793l-2.147 2.146a.5.5 0 0 0 .708.708l3-3a.5.5 0 0 0 0-.708l-3-3a.5.5 0 1 0-.708.708L10.293 7.5H4.5z"/>
+</svg>
+</p>
+        <h3 class="border-top border-secondary pt-5 mt-5">Custom Web Scraping At Your Fingertips</h3>
+        <p class="text-secondary">We don’t sell templates. We build exactly what you need: stable, scalable, and easy to maintain.<br>
+          <a href="https://calendly.com/underdogtechnology-com/30min" target="_blank" class="link-fancy link-fancy-light me-2">Request A Quote</a>
+          <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" fill="currentColor" class="bi bi-arrow-right-circle" viewBox="0 0 16 16">
+  <path fill-rule="evenodd" d="M1 8a7 7 0 1 0 14 0A7 7 0 0 0 1 8zm15 0A8 8 0 1 1 0 8a8 8 0 0 1 16 0zM4.5 7.5a.5.5 0 0 0 0 1h5.793l-2.147 2.146a.5.5 0 0 0 .708.708l3-3a.5.5 0 0 0 0-.708l-3-3a.5.5 0 1 0-.708.708L10.293 7.5H4.5z"/>
+</svg>
+</p>
+      </div>
+    </div>
+  </div>
+</div>
+
+<div id="services" class="bg-black py-vh-3">
+  <div class="container bg-black px-vw-5 py-vh-3 rounded-5 shadow">
+  <div class="row gx-5">
+    <div class="col-12 col-md-6">
+      <div class="card bg-transparent mb-5" data-aos="zoom-in-up">
+        <div class="bg-dark shadow rounded-5 p-0">
+          <img src="img/am/services1.jpg" width="582" height="327" alt="abstract image" class="img-fluid rounded-5 no-bottom-radius" loading="lazy">
+          <div class="p-5">
+            <h2 class="fw-lighter">Custom Web Scraper Development</h2>
+            <p class="pb-4 text-secondary">
+               <ul>
+              <li>For any website: static or dynamic.</li>
+              <li>Output formats: CSV, Excel, JSON API, Google Sheets and more.</li>
+              <li>Technologies: Python + Playwright, Node.js + Cheerio, Apify actors (when needed).</li>
+              </ul>
+            </p>
+            <a href="https://calendly.com/underdogtechnology-com/30min" target="_blank" class="link-fancy link-fancy-light">Request A Custom Quote</a>
+          </div>
+        </div>
+      </div>
+
+      <div class="card bg-transparent" data-aos="zoom-in-up">
+        <div class="bg-dark shadow rounded-5 p-0">
+          <img src="img/am/services2.jpg" width="582" height="442" alt="abstract image" class="img-fluid rounded-5 no-bottom-radius" loading="lazy">
+          <div class="p-5">
+            <h2 class="fw-lighter">Data Delivery & Integration</h2>
+            <p class="pb-4 text-secondary">
+              <ul>
+              <li>Schedule automatic exports (daily/weekly).</li>
+              <li>Connect to CRMs, Airtable, Google Drive and more.</li>
+              <li>REST API endpoints available for developers.</li>
+              </ul>
+              </p>
+            <a href="https://calendly.com/underdogtechnology-com/30min" target="_blank" class="link-fancy link-fancy-light">Request A Custom Quote</a>
+          </div>
+        </div>
+      </div>
+    </div>
+    <div class="col-12 col-md-6">
+      <div class="p-5 pt-0 mt-5" data-aos="fade">
+        <span class="h5 text-secondary fw-lighter">Our Services</span>
+        <h2 class="display-4">Stop fighting with broken scrapers. <br>Let us build one that lasts.</h2>
+      </div>
+      <div class="card bg-transparent mb-5 mt-5" data-aos="zoom-in-up">
+        <div class="bg-dark shadow rounded-5 p-0">
+          <img src="img/am/services3.jpg" width="582" height="390" alt="abstract image" class="img-fluid rounded-5 no-bottom-radius" loading="lazy">
+          <div class="p-5">
+            <h2 class="fw-lighter">Maintenance & Monitoring</h2>
+            <p class="pb-4 text-secondary">
+              <ul>
+              <li>Optional monthly retainer keeps your scrapers alive.</li>
+              <li>We handle site changes, proxy rotation, anti-bot updates.</li>
+              <li>Plans start at $49/mo per scraper.</li>
+              </ul>
+            </p>
+            <a href="https://calendly.com/underdogtechnology-com/30min" target="_blank" class="link-fancy link-fancy-light">Request A Custom Quote</a>
+          </div>
+        </div>
+      </div>
+
+      <div class="card bg-transparent" data-aos="zoom-in-up">
+        <div class="bg-dark shadow rounded-5 p-0">
+          <img src="img/am/services4.jpeg" width="582" height="327" alt="abstract image" class="img-fluid rounded-5 no-bottom-radius" loading="lazy">
+          <div class="p-5">
+            <h2 class="fw-lighter">Automation & Enrichment</h2>
+            <p class="pb-4 text-secondary">
+              <ul>
+              <li>Combine scraping with enrichment tools (emails, pricing, analytics).</li>
+              <li>Example: scrape product listings → enrich with price history → export to Google Sheets.</li>
+              </ul>
+            </p>
+            <a href="https://calendly.com/underdogtechnology-com/30min" target="_blank" class="link-fancy link-fancy-light">Request A Custom Quote</a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+</div>
+
+</div>
+<div id="industries" class="bg-dark position-relative">
+  <div class="container px-vw-5 py-vh-5">
+    <div class="row d-flex align-items-center">
+
+      <div class="col-12 col-lg-7">
+        <img class="img-fluid rounded-5 mb-n5 shadow" src="img/am/industries1.jpg" width="512" height="512" alt="a nice person" loading="lazy" data-aos="zoom-in-right">
+        <img class="img-fluid rounded-5 ms-5 mb-n5 shadow" src="img/am/industries2.jpg" width="512" height="512" alt="another nice person" loading="lazy" data-aos="zoom-in-up">
+      </div>
+      <div class="col-12 col-lg-5 bg-dark rounded-5 py-5" data-aos="fade">
+        <span class="h5 text-secondary fw-lighter">Industries We've Served</span>
+        <h2 class="display-4">We’ve built scrapers that power Analytics Startups, E-Commerce Businesses, Real Estate Agencies and Automation Tools across Europe, Latin America and the US.</h2>
+      </div>
+    </div>
+  </div>
+</div>
+
+<div id="portfolio" class="bg-black py-vh-3">
+  <div class="container bg-black px-vw-5 py-vh-3 rounded-5 shadow">
+  <div class="row gx-5">
+    <div class="col-12 col-md-6">
+      <div class="card bg-transparent mb-5" data-aos="zoom-in-up">
+        <div class="bg-dark shadow rounded-5 p-0">
+          <img src="img/am/asin.png" width="582" height="327" alt="abstract image" class="img-fluid rounded-5 no-bottom-radius" loading="lazy">
+          <div class="p-5">
+            <h2 class="fw-lighter">E-commerce Price & Reviews Tracker</h2>
+            <p class="pb-4 text-secondary">
+               <ul>
+              <li>Monitors product pricing, availability, and reviews in real time.</li>
+              <li>Extracts ASIN-based data for price tracking and sentiment insights.</li>
+              <li>Generates structured outputs for market analysis and alert systems.</li>
+              <li>Designed for scalability and API-based integration.</li>
+              <li>Dual frontend interface: Windows desktop and multi-user web app with analytics, automation and management dashboard.</li>
+              </ul>
+            </p>
+            <a href="https://calendly.com/underdogtechnology-com/30min" target="_blank" class="link-fancy link-fancy-light">Request A Custom Quote</a>
+          </div>
+        </div>
+      </div>
+
+      <div class="card bg-transparent" data-aos="zoom-in-up">
+        <div class="bg-dark shadow rounded-5 p-0">
+          <img src="img/am/b2b.png" width="582" height="442" alt="abstract image" class="img-fluid rounded-5 no-bottom-radius" loading="lazy">
+          <div class="p-5">
+            <h2 class="fw-lighter">B2B Company Finder</h2>
+            <p class="pb-4 text-secondary">
+              <ul>
+              <li>Crawls business directories and LinkedIn-like sites for company data.</li>
+              <li>Extracts key info: industry, location, size, and contact details.</li>
+              <li>Integrates optional email enrichment and classification modules.</li>
+              <li>Optimized for lead generation and CRM integration.</li>
+              <li>Interactive web directory with management dashboard.</li>
+              </ul>
+              </p>
+            <a href="https://calendly.com/underdogtechnology-com/30min" target="_blank" class="link-fancy link-fancy-light">Request A Custom Quote</a>
+          </div>
+        </div>
+      </div>
+    </div>
+    <div class="col-12 col-md-6">
+      <div class="p-5 pt-0 mt-5" data-aos="fade">
+        <span class="h5 text-secondary fw-lighter">Some of Our Past Builds</span>
+        <h2 class="display-4">We've developed dozens of scrapers and data pipelines across multiple industries.</h2>
+      </div>
+      <div class="card bg-transparent mb-5 mt-5" data-aos="zoom-in-up">
+        <div class="bg-dark shadow rounded-5 p-0">
+          <img src="img/am/mls.png" width="582" height="390" alt="abstract image" class="img-fluid rounded-5 no-bottom-radius" loading="lazy">
+          <div class="p-5">
+            <h2 class="fw-lighter">Real Estate Aggregator</h2>
+            <p class="pb-4 text-secondary">
+              <ul>
+              <li>Collects listings from multiple MLS and real estate portals.</li>
+              <li>Normalizes property data with images, pricing, and location metadata.</li>
+              <li>Supports live API or CSV exports for analytics dashboards.</li>
+              <li>Includes smart refresh scheduling and deduplication logic.</li>
+              <li>Multi-user private web app with analytics dashboard and custom search.</li>
+              </ul>
+            </p>
+            <a href="https://calendly.com/underdogtechnology-com/30min" target="_blank" class="link-fancy link-fancy-light">Request A Custom Quote</a>
+          </div>
+        </div>
+      </div>
+
+      <div class="card bg-transparent" data-aos="zoom-in-up">
+        <div class="bg-dark shadow rounded-5 p-0">
+          <img src="img/am/car.png" width="582" height="327" alt="abstract image" class="img-fluid rounded-5 no-bottom-radius" loading="lazy">
+          <div class="p-5">
+            <h2 class="fw-lighter">Car Listings Scraper</h2>
+            <p class="pb-4 text-secondary">
+              <ul>
+              <li>Aggregates listings from leading automotive marketplaces.</li>
+              <li>Captures details like make, model, year, mileage, and dealer info.</li>
+              <li>Filters, deduplicates, and formats listings for data visualization.</li>
+              <li>Automates daily updates with change detection.</li>
+              <li>Public-facing web portal with private management and analytics dashboard.</li>
+              </ul>
+            </p>
+            <a href="https://calendly.com/underdogtechnology-com/30min" target="_blank" class="link-fancy link-fancy-light">Request A Custom Quote</a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+</div>
+
+</div>
+<div id="process" class="bg-dark position-relative">
+  <div class="container px-vw-5 py-vh-5">
+    <div class="row d-flex align-items-center">
+      <div class="col-12 col-lg-7">
+        <img class="img-fluid rounded-5 mb-n5 shadow" src="img/am/process1.jpg" width="512" height="512" alt="a nice person" loading="lazy" data-aos="zoom-in-right">
+        <img class="img-fluid rounded-5 ms-5 mb-n5 shadow" src="img/am/process2.jpg" width="512" height="512" alt="another nice person" loading="lazy" data-aos="zoom-in-up">
+      </div>
+      <div class="col-12 col-lg-5 bg-dark rounded-5 py-5" data-aos="fade">
+        <span class="h5 text-secondary fw-lighter">Our Process</span>
+        <h2 class="display-4">Schedule a call, share your project details, and we’ll review everything together. Within 24 hours, you’ll receive a custom quote and timeline. Once approved, you pay half to start and the rest upon delivery.</h2>
+      </div>
+    </div>
+  </div>
+</div>
+
+<div id="pricing" class="bg-black">
+<div class="container px-vw-5 py-vh-5">
+  
+  <div class="row d-flex align-items-center text-center">
+    <h1 class="display-huge mt-3 mb-3 lh-1">Starter Scraper</h1>
+    <div class="col-12 col-lg-5 text-center text-lg-end" data-aos="zoom-in-right">
+      <span class="h5 text-secondary fw-lighter">Best for</span>
+      <h2 class="display-4">Individuals, freelancers or startups needing quick access to structured data from one site</h2>
+    </div>
+    <div class="col-12 col-lg-7 bg-dark rounded-5 py-vh-3 text-center my-5" data-aos="zoom-in-up">
+      <h2 class="display-huge mb-5">
+        <span class="fs-4 me-2 fw-light"><span class="fs-6 fw-light">From </span> $</span><span class="border-bottom border-5">149</span></h2>
+      <p class="lead text-secondary">Ideal for simple, single-source scraping projects. Includes setup, deployment and structured output in CSV or JSON format. Basic anti-blocking logic and documentation included.</p>
+      <a href="https://calendly.com/underdogtechnology-com/30min" target="_blank" class="btn btn-xl btn-light">Get Started
+        <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="currentColor" class="bi bi-arrow-right" viewBox="0 0 16 16">
+  <path fill-rule="evenodd" d="M1 8a.5.5 0 0 1 .5-.5h11.793l-3.147-3.146a.5.5 0 0 1 .708-.708l4 4a.5.5 0 0 1 0 .708l-4 4a.5.5 0 0 1-.708-.708L13.293 8.5H1.5A.5.5 0 0 1 1 8z"/>
+</svg>
+</a>
+    </div>
+  </div>
+
+  <br>
+
+  <div class="row d-flex align-items-center text-center">
+    <h1 class="display-huge mt-3 mb-3 lh-1">Professional Scraper</h1>
+    <div class="col-12 col-lg-5 text-center text-lg-end" data-aos="zoom-in-right">
+      <span class="h5 text-secondary fw-lighter">Best for</span>
+      <h2 class="display-4">Growing businesses or agencies that rely on regular, stable data pipelines</h2>
+    </div>
+    <div class="col-12 col-lg-7 bg-dark rounded-5 py-vh-3 text-center my-5" data-aos="zoom-in-up">
+      <h2 class="display-huge mb-5">
+        <span class="fs-4 me-2 fw-light"><span class="fs-6 fw-light">From </span> $</span><span class="border-bottom border-5">399</span></h2>
+      <p class="lead text-secondary">Complete, production-ready scraper with robust proxy rotation, anti-captcha handling and monitoring. Delivers clean, structured datasets or API endpoints ready for integration. Includes maintenance and minor updates for 30 days.</p>
+      <a href="https://calendly.com/underdogtechnology-com/30min" target="_blank" class="btn btn-xl btn-light">Get Started
+        <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="currentColor" class="bi bi-arrow-right" viewBox="0 0 16 16">
+  <path fill-rule="evenodd" d="M1 8a.5.5 0 0 1 .5-.5h11.793l-3.147-3.146a.5.5 0 0 1 .708-.708l4 4a.5.5 0 0 1 0 .708l-4 4a.5.5 0 0 1-.708-.708L13.293 8.5H1.5A.5.5 0 0 1 1 8z"/>
+</svg>
+</a>
+    </div>
+  </div>
+
+  <br>
+
+  <div class="row d-flex align-items-center text-center">
+    <h1 class="display-huge mt-3 mb-3 lh-1">Custom Data API</h1>
+    <div class="col-12 col-lg-5 text-center text-lg-end" data-aos="zoom-in-right">
+      <span class="h5 text-secondary fw-lighter">Best for</span>
+      <h2 class="display-4">Teams or companies wanting live data feeds, analytics dashboards or client-facing applications</h2>
+    </div>
+    <div class="col-12 col-lg-7 bg-dark rounded-5 py-vh-3 text-center my-5" data-aos="zoom-in-up">
+      <h2 class="display-huge mb-5">
+        <span class="fs-4 me-2 fw-light"><span class="fs-6 fw-light">From </span> $</span><span class="border-bottom border-5">899</span></h2>
+      <p class="lead text-secondary">Full-featured custom scraper and hosted API solution. Includes advanced scheduling, user authentication and real-time query support. Delivered with technical documentation and dashboard integration support.</p>
+      <a href="https://calendly.com/underdogtechnology-com/30min" target="_blank" class="btn btn-xl btn-light">Get Started
+        <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="currentColor" class="bi bi-arrow-right" viewBox="0 0 16 16">
+  <path fill-rule="evenodd" d="M1 8a.5.5 0 0 1 .5-.5h11.793l-3.147-3.146a.5.5 0 0 1 .708-.708l4 4a.5.5 0 0 1 0 .708l-4 4a.5.5 0 0 1-.708-.708L13.293 8.5H1.5A.5.5 0 0 1 1 8z"/>
+</svg>
+</a>
+    </div>
+  </div>
+
+  <br>
+
+   <div class="row d-flex align-items-center text-center">
+    <h1 class="display-huge mt-3 mb-3 lh-1">Enterprise Solution</h1>
+    <div class="col-12 col-lg-5 text-center text-lg-end" data-aos="zoom-in-right">
+      <span class="h5 text-secondary fw-lighter">Best for</span>
+      <h2 class="display-4">Corporations or data-driven platforms that need scalable, compliant and secure long-term data collection systems</h2>
+    </div>
+    <div class="col-12 col-lg-7 bg-dark rounded-5 py-vh-3 text-center my-5" data-aos="zoom-in-up">
+      <h2 class="display-huge mb-5">
+        <span class="border-bottom border-5">Custom Quote</span></h2>
+      <p class="lead text-secondary">Tailor-made data infrastructure for high-scale needs. Includes end-to-end design, scraping clusters, database setup and continuous maintenance with SLA and support. NDA and private Git repository provided.</p>
+      <a href="https://calendly.com/underdogtechnology-com/30min" target="_blank" class="btn btn-xl btn-light">Get Started
+        <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="currentColor" class="bi bi-arrow-right" viewBox="0 0 16 16">
+  <path fill-rule="evenodd" d="M1 8a.5.5 0 0 1 .5-.5h11.793l-3.147-3.146a.5.5 0 0 1 .708-.708l4 4a.5.5 0 0 1 0 .708l-4 4a.5.5 0 0 1-.708-.708L13.293 8.5H1.5A.5.5 0 0 1 1 8z"/>
+</svg>
+</a>
+    </div>
+  </div>
+
+</div>
+</div>
+
+<div id="stats" class="container-fluid px-vw-5 position-relative" data-aos="fade">
+<div class="position-absolute w-100 h-50 bg-black top-0 start-0"></div>
+<div class="position-relative py-vh-5 bg-cover bg-center rounded-5" style="background-image: url(img/webp/abstract12.webp)">
+  <div class="container bg-black px-vw-5 py-vh-3 rounded-5 shadow">
+  <div class="row d-flex align-items-center">
+
+  <div class="col-6 d-flex align-items-center bg-dark shadow rounded-5 p-0" data-aos="zoom-in-up">
+    <div class="row d-flex justify-content-center">
+      <div class="col-12">
+    <img src="img/am/ut1.png" width="750" height="500" alt="Underdog Technology" class="img-fluid rounded-5" loading="lazy">
+  </div>
+  <div class="col-12 col-lg-10 col-xl-8 text-center my-5">
+    <p class="lead border-bottom pb-4 border-secondary">Underdog Technology was born from years of hands-on scraping work. We’ve built dozens of private scrapers, APIs and automations for real businesses. We understand the headaches of maintenance and scaling, so we build with that in mind.</p>
+    <p class="text-secondary text-center">UnderdogTechnology.com</p>
+</div>
+</div>
+</div>
+  <div class="col-5 offset-1">
+    <span class="h5 text-secondary fw-lighter">Our Numbers</span>
+    <h2 class="display-huge fw-bolder" data-aos="zoom-in-left">30+</h2>
+<p class="h4 fw-lighter text-secondary">
+    Automated scrapers built, customized for clients and internal tools.
+</p>
+
+<h2 class="display-huge fw-bolder border-top border-secondary pt-5 mt-5" data-aos="zoom-in-left">2M+</h2>
+<p class="h4 fw-lighter text-secondary">
+Pages processed with efficient proxy rotation and concurrency handling.
+</p>
+<h2 class="display-huge fw-bolder border-top border-secondary pt-5 mt-5" data-aos="zoom-in-left">99.2%</h2>
+<p class="h4 fw-lighter text-secondary">
+Average uptime through smart error handling and adaptive retries.
+</p>
+</div>
+  </div>
+</div>
+
+</div>
+</div>
+<div id="reviews" class="bg-dark py-vh-5">
+<div class="container px-vw-5">
+  <div class="row d-flex gx-5 align-items-center">
+    <div class="col-12 col-lg-6">
+      <div class="rounded-5 bg-black p-5 shadow" data-aos="zoom-in-right">
+        <div class="fs-1">
+          <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="currentColor" class="bi bi-star-fill" viewBox="0 0 16 16">
+  <path d="M3.612 15.443c-.386.198-.824-.149-.746-.592l.83-4.73L.173 6.765c-.329-.314-.158-.888.283-.95l4.898-.696L7.538.792c.197-.39.73-.39.927 0l2.184 4.327 4.898.696c.441.062.612.636.282.95l-3.522 3.356.83 4.73c.078.443-.36.79-.746.592L8 13.187l-4.389 2.256z"/>
+</svg>
+
+
+          <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="currentColor" class="bi bi-star-fill" viewBox="0 0 16 16">
+  <path d="M3.612 15.443c-.386.198-.824-.149-.746-.592l.83-4.73L.173 6.765c-.329-.314-.158-.888.283-.95l4.898-.696L7.538.792c.197-.39.73-.39.927 0l2.184 4.327 4.898.696c.441.062.612.636.282.95l-3.522 3.356.83 4.73c.078.443-.36.79-.746.592L8 13.187l-4.389 2.256z"/>
+</svg>
+
+
+          <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="currentColor" class="bi bi-star-fill" viewBox="0 0 16 16">
+  <path d="M3.612 15.443c-.386.198-.824-.149-.746-.592l.83-4.73L.173 6.765c-.329-.314-.158-.888.283-.95l4.898-.696L7.538.792c.197-.39.73-.39.927 0l2.184 4.327 4.898.696c.441.062.612.636.282.95l-3.522 3.356.83 4.73c.078.443-.36.79-.746.592L8 13.187l-4.389 2.256z"/>
+</svg>
+
+
+          <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="currentColor" class="bi bi-star-fill" viewBox="0 0 16 16">
+  <path d="M3.612 15.443c-.386.198-.824-.149-.746-.592l.83-4.73L.173 6.765c-.329-.314-.158-.888.283-.95l4.898-.696L7.538.792c.197-.39.73-.39.927 0l2.184 4.327 4.898.696c.441.062.612.636.282.95l-3.522 3.356.83 4.73c.078.443-.36.79-.746.592L8 13.187l-4.389 2.256z"/>
+</svg>
+
+
+          <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="currentColor" class="bi bi-star-fill" viewBox="0 0 16 16">
+  <path d="M3.612 15.443c-.386.198-.824-.149-.746-.592l.83-4.73L.173 6.765c-.329-.314-.158-.888.283-.95l4.898-.696L7.538.792c.197-.39.73-.39.927 0l2.184 4.327 4.898.696c.441.062.612.636.282.95l-3.522 3.356.83 4.73c.078.443-.36.79-.746.592L8 13.187l-4.389 2.256z"/>
+</svg>
+
+
+        </div>
+        <p class="text-secondary lead">"We needed a unified property data feed that could merge listings from several MLS sources. Underdog Technology delivered a flawless scraper with clean data and solid uptime. It saved us weeks of manual work."</p>
+        <div class="d-flex justify-content-start align-items-center border-top border-secondary pt-3">
+          <img src="img/am/mls.png" width="96" height="96" class="rounded-circle me-3" alt="a nice person" data-aos="fade" loading="lazy">
+          <div>
+            <span class="h6 fw-5">CEO</span><br>
+            <small class="text-secondary">Real Estate Analytics Startup, Idaho</small>
+          </div>
+        </div>
+      </div>
+      <div class="rounded-5 bg-black p-5 shadow mt-5" data-aos="zoom-in-right">
+        <div class="fs-1">
+          <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="currentColor" class="bi bi-star-fill" viewBox="0 0 16 16">
+  <path d="M3.612 15.443c-.386.198-.824-.149-.746-.592l.83-4.73L.173 6.765c-.329-.314-.158-.888.283-.95l4.898-.696L7.538.792c.197-.39.73-.39.927 0l2.184 4.327 4.898.696c.441.062.612.636.282.95l-3.522 3.356.83 4.73c.078.443-.36.79-.746.592L8 13.187l-4.389 2.256z"/>
+</svg>
+
+
+          <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="currentColor" class="bi bi-star-fill" viewBox="0 0 16 16">
+  <path d="M3.612 15.443c-.386.198-.824-.149-.746-.592l.83-4.73L.173 6.765c-.329-.314-.158-.888.283-.95l4.898-.696L7.538.792c.197-.39.73-.39.927 0l2.184 4.327 4.898.696c.441.062.612.636.282.95l-3.522 3.356.83 4.73c.078.443-.36.79-.746.592L8 13.187l-4.389 2.256z"/>
+</svg>
+
+
+          <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="currentColor" class="bi bi-star-fill" viewBox="0 0 16 16">
+  <path d="M3.612 15.443c-.386.198-.824-.149-.746-.592l.83-4.73L.173 6.765c-.329-.314-.158-.888.283-.95l4.898-.696L7.538.792c.197-.39.73-.39.927 0l2.184 4.327 4.898.696c.441.062.612.636.282.95l-3.522 3.356.83 4.73c.078.443-.36.79-.746.592L8 13.187l-4.389 2.256z"/>
+</svg>
+
+
+          <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="currentColor" class="bi bi-star-fill" viewBox="0 0 16 16">
+  <path d="M3.612 15.443c-.386.198-.824-.149-.746-.592l.83-4.73L.173 6.765c-.329-.314-.158-.888.283-.95l4.898-.696L7.538.792c.197-.39.73-.39.927 0l2.184 4.327 4.898.696c.441.062.612.636.282.95l-3.522 3.356.83 4.73c.078.443-.36.79-.746.592L8 13.187l-4.389 2.256z"/>
+</svg>
+
+
+          <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="currentColor" class="bi bi-star-half" viewBox="0 0 16 16">
+  <path d="M5.354 5.119 7.538.792A.516.516 0 0 1 8 .5c.183 0 .366.097.465.292l2.184 4.327 4.898.696A.537.537 0 0 1 16 6.32a.548.548 0 0 1-.17.445l-3.523 3.356.83 4.73c.078.443-.36.79-.746.592L8 13.187l-4.389 2.256a.52.52 0 0 1-.146.05c-.342.06-.668-.254-.6-.642l.83-4.73L.173 6.765a.55.55 0 0 1-.172-.403.58.58 0 0 1 .085-.302.513.513 0 0 1 .37-.245l4.898-.696zM8 12.027a.5.5 0 0 1 .232.056l3.686 1.894-.694-3.957a.565.565 0 0 1 .162-.505l2.907-2.77-4.052-.576a.525.525 0 0 1-.393-.288L8.001 2.223 8 2.226v9.8z"/>
+</svg>
+
+        </div>
+        <p class="text-secondary lead">"We asked for a car listings aggregator that could handle multiple regions, and the result exceeded expectations. The data is always consistent and delivered fast, it’s the backbone of our search engine now.”</p>
+        <div class="d-flex justify-content-start align-items-center border-top border-secondary pt-3">
+          <img src="img/am/car.png" width="96" height="96" class="rounded-circle me-3" alt="a nice person" data-aos="fade" loading="lazy">
+          <div>
+            <span class="h6 fw-5">Founder</span><br>
+            <small class="text-secondary">Automotive Platform, Florida</small>
+          </div>
+        </div>
+      </div>
+
+    </div>
+    <div class="col-12 col-lg-6">
+      <div class="p-5 pt-0" data-aos="fade">
+        <span class="h5 text-secondary fw-lighter">What Clients Say</span>
+        <h2 class="display-4">Trusted by companies and professionals who rely on clean, structured data.</h2>
+      </div>
+      <div class="rounded-5 bg-black p-5 shadow mt-5 gradient" data-aos="zoom-in-left">
+        <div class="fs-1">
+          <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="currentColor" class="bi bi-star-fill" viewBox="0 0 16 16">
+  <path d="M3.612 15.443c-.386.198-.824-.149-.746-.592l.83-4.73L.173 6.765c-.329-.314-.158-.888.283-.95l4.898-.696L7.538.792c.197-.39.73-.39.927 0l2.184 4.327 4.898.696c.441.062.612.636.282.95l-3.522 3.356.83 4.73c.078.443-.36.79-.746.592L8 13.187l-4.389 2.256z"/>
+</svg>
+
+
+          <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="currentColor" class="bi bi-star-fill" viewBox="0 0 16 16">
+  <path d="M3.612 15.443c-.386.198-.824-.149-.746-.592l.83-4.73L.173 6.765c-.329-.314-.158-.888.283-.95l4.898-.696L7.538.792c.197-.39.73-.39.927 0l2.184 4.327 4.898.696c.441.062.612.636.282.95l-3.522 3.356.83 4.73c.078.443-.36.79-.746.592L8 13.187l-4.389 2.256z"/>
+</svg>
+
+
+          <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="currentColor" class="bi bi-star-fill" viewBox="0 0 16 16">
+  <path d="M3.612 15.443c-.386.198-.824-.149-.746-.592l.83-4.73L.173 6.765c-.329-.314-.158-.888.283-.95l4.898-.696L7.538.792c.197-.39.73-.39.927 0l2.184 4.327 4.898.696c.441.062.612.636.282.95l-3.522 3.356.83 4.73c.078.443-.36.79-.746.592L8 13.187l-4.389 2.256z"/>
+</svg>
+
+
+          <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="currentColor" class="bi bi-star-fill" viewBox="0 0 16 16">
+  <path d="M3.612 15.443c-.386.198-.824-.149-.746-.592l.83-4.73L.173 6.765c-.329-.314-.158-.888.283-.95l4.898-.696L7.538.792c.197-.39.73-.39.927 0l2.184 4.327 4.898.696c.441.062.612.636.282.95l-3.522 3.356.83 4.73c.078.443-.36.79-.746.592L8 13.187l-4.389 2.256z"/>
+</svg>
+
+
+          <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="currentColor" class="bi bi-star-fill" viewBox="0 0 16 16">
+  <path d="M3.612 15.443c-.386.198-.824-.149-.746-.592l.83-4.73L.173 6.765c-.329-.314-.158-.888.283-.95l4.898-.696L7.538.792c.197-.39.73-.39.927 0l2.184 4.327 4.898.696c.441.062.612.636.282.95l-3.522 3.356.83 4.73c.078.443-.36.79-.746.592L8 13.187l-4.389 2.256z"/>
+</svg>
+
+
+        </div>
+        <p class="lead">"The tracker has been a game changer for our product team. It updates our competitor prices and review metrics daily, completely automated. Integration with our dashboard was smooth from day one."</p>
+        <div class="d-flex justify-content-start align-items-center border-top pt-3">
+          <img src="img/am/asin.png" width="96" height="96" class="rounded-circle me-3" alt="a nice person" data-aos="fade" loading="lazy">
+          <div>
+            <span class="h6 fw-5">CEO</span><br>
+            <small>E-Commerce Company, Berlin</small>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+
+</div>
+
+    </main>
+
+    <footer class="bg-black border-top border-dark">
+  <div class="container py-vh-4 text-secondary fw-lighter">
+    <div class="row">
+      <div class="col-12 col-lg-5 py-4 text-center text-lg-start">
+            <a class="navbar-brand pe-md-4 fs-4 col-12 col-md-auto text-center" href="#home">
+    <span class="ms-md-1 mt-1 fw-bolder me-md-5">
+        <img src="img/logo.png" width="60px" height="60px" class="img-fluid">
+      </span>
+</a>
+
+      </div>
+      <div class="col border-end border-dark">
+        <span class="h6">Company</span>
+<ul class="nav flex-column">
+  <li class="nav-item">
+    <a href="#home" class="link-fancy link-fancy-light">Home</a>
+  </li>
+  <li class="nav-item">
+    <a href="#about" class="link-fancy link-fancy-light">About</a>
+  </li>
+
+  <li class="nav-item">
+    <a href="#stats" class="link-fancy link-fancy-light">Stats</a>
+  </li>
+  <li class="nav-item">
+    <a href="#reviews" class="link-fancy link-fancy-light">Reviews</a>
+  </li>
+</ul>
+      </div>
+      <div class="col border-end border-dark">
+                <span class="h6">Services</span>
+                <ul class="nav flex-column">
+                  <li class="nav-item">
+                    <a href="#services" class="link-fancy link-fancy-light">Services</a>
+                  </li>
+                  <li class="nav-item">
+                    <a href="#industries" class="link-fancy link-fancy-light">Industries</a>
+                  </li>
+
+                  <li class="nav-item">
+                    <a href="#portfolio" class="link-fancy link-fancy-light">Portfolio</a>
+                  </li>
+                  <li class="nav-item">
+                    <a href="#process" class="link-fancy link-fancy-light">Process</a>
+                  </li>
+                  <li class="nav-item">
+                    <a href="#pricing" class="link-fancy link-fancy-light">Pricing</a>
+                  </li>
+                </ul>
+      </div>
+      <div class="col">
+                <span class="h6">Contact</span>
+                <ul class="nav flex-column">
+                  <li class="nav-item">
+                    <a href="mailto:info@underdogtechnology.com" class="link-fancy link-fancy-light">info@underdogtechnology.com</a>
+                  </li>
+                  <li class="nav-item">
+                    <a href="mailto:support@underdogtechnology.com" class="link-fancy link-fancy-light">support@underdogtechnology.com</a>
+                  </li>
+
+                  <li class="nav-item">
+                    <a href="underdogtechnology.com" class="link-fancy link-fancy-light">underdogtechnology.com</a>
+                  </li>
+                  <li class="nav-item">
+                    <a href="https://calendly.com/underdogtechnology-com/30min" target="_blank" class="link-fancy link-fancy-light">Request A Quote</a>
+                  </li>
+                </ul>
+      </div>
+    </div>
+  </div>
+  
+  <!-- Social Icons -->
+  <div class="footer-social">
+    <a href="https://www.facebook.com/profile.php?id=61583491854439" target="_blank" aria-label="Facebook">
+      <i class="fab fa-facebook-f"></i>
+    </a>
+    <a href="https://x.com/UnderdogTechno" target="_blank" aria-label="X (Twitter)">
+      <i class="fab fa-x-twitter"></i>
+    </a>
+    <a href="https://www.instagram.com/underdogtechnology/" target="_blank" aria-label="Instagram">
+      <i class="fab fa-instagram"></i>
+    </a>
+  </div>
+  <br>
+  <div class="container text-center small py-vh-2 border-top border-dark">© Copyright
+    <a href="#home" class="link-fancy link-fancy-light">Underdog Technologies</a>. All Rights Reserved.
+  </div>
+</footer>
+
+
+
+
+
+
+
+
+<script src="js/bootstrap.bundle.min.js"></script>
+<script src="js/aos.js"></script>
+<script>
+AOS.init({
+ duration: 800, // values from 0 to 3000, with step 50ms
+});
+</script>
+<script>
+  let scrollpos = window.scrollY
+  const header = document.querySelector(".navbar")
+  const header_height = header.offsetHeight
+
+  const add_class_on_scroll = () => header.classList.add("scrolled", "shadow-sm")
+  const remove_class_on_scroll = () => header.classList.remove("scrolled", "shadow-sm")
+
+  window.addEventListener('scroll', function() {
+    scrollpos = window.scrollY;
+
+    if (scrollpos >= header_height) { add_class_on_scroll() }
+    else { remove_class_on_scroll() }
+
+    console.log(scrollpos)
+  })
+</script>
+
+  </body>
+</html>
